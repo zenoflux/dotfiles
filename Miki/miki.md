@@ -1,5 +1,6 @@
 # Miki, a cozy XFCE rice.
 I figured all works of art should have a name so I decided to call this one Miki. Aptly named after Miki Matsubara as all I wanna do when I look at this chill and bump some cool ass city pop. My current daily driver.
+![Miki](https://raw.githubusercontent.com/zenoflux/dotfiles/refs/heads/main/Miki/mikirice.png)
 
 ## Disclaimer
 Most of all of these pieces weren't made by me. I will leave links below with where I originally found them. I am just simply putting all the puzzle pieces together. If you like em, please show the original creators some luv.
