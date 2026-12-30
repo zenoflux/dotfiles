@@ -8,3 +8,6 @@ Most of all of these pieces weren't made by me. I will leave links below with wh
 Style: [IndigoMagic](https://www.xfce-look.org/p/1371886) - Shoutout to DAVEM82
 <br>
 Icons: [Pixora Dark](https://github.com/tsora1603/pixora-icons) - Shoutout to tsora1603
+<br>
+Font: [Gohu](https://font.gohu.org/) - Shoutout to hchargois
+
