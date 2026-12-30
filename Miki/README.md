@@ -13,4 +13,6 @@ Icons: [Pixora Dark](https://github.com/tsora1603/pixora-icons) - Shoutout to ts
 Font: [Gohu](https://font.gohu.org/) - Shoutout to hchargois
 <br>
 Clock Widget: [Conky](https://github.com/brndnmtthws/conky) with a custom .conf file - Shoutout to brndnmtthws
+<br>
+Firefox Theme: [RetroWebExplorer](https://addons.mozilla.org/en-US/firefox/addon/retro-web-explorer/) - Shoutout to OneMoreDev
 
