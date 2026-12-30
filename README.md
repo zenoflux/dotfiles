@@ -1,8 +1,6 @@
-# .files//Sign
-#### Get it? Like .hack?
-![Tsukasa from .hack//Sign.](path/to/image.jpg)
-*Figure 1: Your caption text goes here.*
-People keep asking me about my desktop theme, I figured I'll just upload everything here.
+# dotfiles
+
+People keep asking me about my desktop theme, I wanted to make it easily reproducible so here we are
 
 ## Disclaimer
 A lot of these dotfiles were fitted together with various pieces I have found from places all over the internet. 
