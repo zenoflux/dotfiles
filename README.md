@@ -1,5 +1,7 @@
 # .files//Sign
-#### Get it? Like .hack? Whatever, man.
+#### Get it? Like .hack?
+![Tsukasa from .hack//Sign.](path/to/image.jpg)
+*Figure 1: Your caption text goes here.*
 People keep asking me about my desktop theme, I figured I'll just upload everything here.
 
 ## Disclaimer
